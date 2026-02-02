@@ -1,0 +1,5 @@
+version: "0.1.0"
+description: "TCP logcat + rotating log sink for ESP-IDF"
+dependencies:
+  idf: ">=5.1"
+
