@@ -3,7 +3,7 @@ menu "ESP logcat configuration"
 config ESP_LOGCAT_TCP_PORT
 	int "TCP port for logcat server"
 	default 11884
-	range 10000-50000
+	range 10000 50000
 	help 
 		Select the port number the TCP server listens to
 

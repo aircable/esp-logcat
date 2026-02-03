@@ -4,4 +4,6 @@ idf_component_register(
         "src/tcp_server.c"
     INCLUDE_DIRS
         "include"
+    REQUIRES
+        esp_timer
 )
